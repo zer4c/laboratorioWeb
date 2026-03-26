@@ -48,17 +48,17 @@ function verificarGanador() {
       let nombre = "botonsito" + i + "" + j;
       const doc = document.getElementById(nombre);
       const color = getComputedStyle(doc);
-      if(color.backgroundColor === colorJugador1){
+      if (color.backgroundColor === colorJugador1) {
         color1++;
-      }else if(color.backgroundColor === colorJugador2){
+      } else if (color.backgroundColor === colorJugador2) {
         color2++;
       }
     }
   }
   const doc = document.getElementById("MensajeGanador");
-  if(color1 === 16){
-    doc.value = "Jugador 1 Gano";
-  }else if(color2 === 16){
-    doc.value = "Jugador 2 Gano";
+if (color1 === 16) {
+    doc.innerText = "El Jugador 1 ha ganado";
+  } else if (color2 === 16) {
+    doc.innerText = "El Jugador 2 ha ganado";
   }
 }
