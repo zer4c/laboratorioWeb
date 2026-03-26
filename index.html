@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Laboratorio 1 - Web</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Juego Web</h1>
+      <p>
+        Este es un juego para cambiar colores, las condiciones para victoria. Es
+        que un jugador consiga pintar todo el tablero de un solo color
+      </p>
+    </header>
+    <section class="Tablero">
+      <button id="botonsito00" onclick="jugarTurno(0, 0)"></button>
+      <button id="botonsito01" onclick="jugarTurno(0, 1)"></button>
+      <button id="botonsito02" onclick="jugarTurno(0, 2)"></button>
+      <button id="botonsito03" onclick="jugarTurno(0, 3)"></button>
+      <button id="botonsito10" onclick="jugarTurno(1, 0)"></button>
+      <button id="botonsito11" onclick="jugarTurno(1, 1)"></button>
+      <button id="botonsito12" onclick="jugarTurno(1, 2)"></button>
+      <button id="botonsito13" onclick="jugarTurno(1, 3)"></button>
+      <button id="botonsito20" onclick="jugarTurno(2, 0)"></button>
+      <button id="botonsito21" onclick="jugarTurno(2, 1)"></button>
+      <button id="botonsito22" onclick="jugarTurno(2, 2)"></button>
+      <button id="botonsito23" onclick="jugarTurno(2, 3)"></button>
+      <button id="botonsito30" onclick="jugarTurno(3, 0)"></button>
+      <button id="botonsito31" onclick="jugarTurno(3, 1)"></button>
+      <button id="botonsito32" onclick="jugarTurno(3, 2)"></button>
+      <button id="botonsito33" onclick="jugarTurno(3, 3)"></button>
+    </section>
+
+    <section class="infomacion">
+      <p>Turno actual: <span class="turno">0</span></p>
+    </section>
+    <p id="MensajeGanador"></p>
+    <script src="script.js"></script>
+  </body>
+</html>
